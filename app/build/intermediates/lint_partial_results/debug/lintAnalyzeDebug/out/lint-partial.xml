@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.13.2" type="partial_results">
+    <map id="NotificationPermission">
+        <entry
+            name="source"
+            boolean="true"/>
+    </map>
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.settings.APP_NOTIFICATION_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/ui/settings/SettingsScreen.kt"
+                            line="89"
+                            column="34"
+                            startOffset="3565"
+                            endLine="89"
+                            endColumn="83"
+                            endOffset="3614"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.datnuclear.daysleft.MainActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.datnuclear.daysleft.widget.LargeWidgetReceiver"
+                    boolean="true"/>
+                <entry
+                    name="com.datnuclear.daysleft.widget.MediumWidgetReceiver"
+                    boolean="true"/>
+                <entry
+                    name="com.datnuclear.daysleft.widget.SmallWidgetReceiver"
+                    boolean="true"/>
+                <entry
+                    name="com.datnuclear.daysleft.widget.WidgetConfigActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.list_add"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="26"
+            column="13"
+            startOffset="1749"
+            endLine="26"
+            endColumn="28"
+            endOffset="1764"/>
+        <location id="R.string.paywall_nothing_to_restore"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="107"
+            column="13"
+            startOffset="6290"
+            endLine="107"
+            endColumn="46"
+            endOffset="6323"/>
+        <location id="R.string.paywall_restored"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="106"
+            column="13"
+            startOffset="6215"
+            endLine="106"
+            endColumn="36"
+            endOffset="6238"/>
+        <entry
+            name="model"
+            string="color[ic_launcher_background(U),window_background(U)],drawable[ic_launcher_foreground(U),ic_stat_daysleft(U),widget_preview_background(U)],layout[widget_preview_large(U),widget_preview_medium(U),widget_preview_small(U)],mipmap[ic_launcher(U)],string[app_name(U),widget_name_small(U),widget_name_medium(U),widget_name_large(U),widget_preview_number(U),widget_preview_unit(U),widget_description(U),widget_empty(U),widget_large_locked(U),onboarding_next(U),onboarding_title_value(U),onboarding_body_value(U),onboarding_title_widget(U),onboarding_body_widget(U),onboarding_title_reminders(U),onboarding_body_reminders(U),onboarding_allow(U),onboarding_skip(U),list_title(U),list_empty_title(U),list_empty_body(U),list_add(D),list_add_content_description(U),list_settings_content_description(U),list_deleted(U),action_undo(U),action_pin(U),action_unpin(U),action_back(U),editor_new_title(U),editor_edit_title(U),editor_name(U),editor_name_error(U),editor_emoji(U),editor_date(U),editor_time(U),editor_include_time(U),editor_category(U),editor_mode(U),editor_repeat(U),editor_reminders(U),editor_theme(U),editor_photo(U),editor_photo_remove(U),editor_pin(U),editor_save(U),editor_cancel(U),editor_ok(U),reminder_week(U),reminder_day(U),reminder_same_day(U),mode_countdown(U),mode_count_up(U),mode_auto(U),repeat_none(U),repeat_yearly(U),repeat_monthly(U),category_love(U),category_family(U),category_school(U),category_travel(U),category_holiday(U),category_personal(U),category_other(U),theme_title(U),theme_premium(U),theme_minimal_light(U),theme_minimal_dark(U),theme_sunset(U),theme_polaroid(U),theme_poster(U),theme_progress(U),theme_calendar(U),theme_neon(U),detail_missing(U),detail_edit(U),detail_delete(U),detail_share_story(U),detail_share_square(U),detail_delete_title(U),detail_delete_body(U),share_chooser(U),paywall_title(U),paywall_subtitle(U),paywall_yearly(U),paywall_monthly(U),paywall_lifetime(U),paywall_best_value(U),paywall_continue(U),paywall_restore(U),paywall_terms(U),paywall_privacy(U),paywall_renewal(U),paywall_unavailable(U),paywall_debug_hint(U),paywall_debug_unlock(U),paywall_restored(D),paywall_nothing_to_restore(D),config_title(U),config_empty(U),config_open_app(U),config_large_title(U),config_large_body(U),config_large_add(U),config_see_plans(U),settings_title(U),settings_restore(U),settings_privacy(U),settings_terms(U),settings_notifications(U),settings_battery(U),settings_debug_pro(U),settings_version(U),notification_channel_name(U),notification_channel_description(U),notify_lead_love(U),notify_lead_family(U),notify_lead_school(U),notify_lead_travel(U),notify_lead_holiday(U),notify_lead_personal(U),notify_lead_other(U),notify_today(U),notify_tomorrow(U),notify_in(U),unit_day(U),unit_days(U),legal_privacy_title(U),legal_terms_title(U),legal_privacy_body(U),legal_terms_body(U)],style[Theme_DaysLeft(U)],xml[data_extraction_rules(U),backup_rules(U),widget_small(U),widget_medium(U),widget_large(U),file_paths(U)];5^4,6^4^d^e,7^4^d^e,8^0^2,8c^1,8f^f^7,90^f^6,91^f^5;;;"/>
+    </map>
+
+</incidents>

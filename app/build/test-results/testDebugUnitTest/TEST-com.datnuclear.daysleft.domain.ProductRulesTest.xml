@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.datnuclear.daysleft.domain.ProductRulesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-07T11:21:21.251Z" hostname="DATTH" time="0.183">
+  <properties/>
+  <testcase name="pinnedEventsSortFirst" classname="com.datnuclear.daysleft.domain.ProductRulesTest" time="0.003"/>
+  <testcase name="freeTierLimits" classname="com.datnuclear.daysleft.domain.ProductRulesTest" time="0.001"/>
+  <testcase name="pinnedEventsSortFirstInAFlow" classname="com.datnuclear.daysleft.domain.ProductRulesTest" time="0.177"/>
+  <testcase name="themesMatchTheSharedCatalog" classname="com.datnuclear.daysleft.domain.ProductRulesTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,867 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.13.2" type="incidents">
+
+    <incident
+        id="IntentFilterUniqueDataAttributes"
+        severity="warning"
+        message="Consider splitting data tag into multiple tags with individual attributes to avoid confusion">
+        <fix-replace
+            description="Replace with &lt;data android:scheme=&quot;daysleft&quot; />..."
+            robot="true"
+            replacement="&lt;data android:scheme=&quot;daysleft&quot; />&#xA;                &lt;data android:host=&quot;event&quot; />"
+            priority="0"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="33"
+            column="17"
+            startOffset="1446"
+            endLine="33"
+            endColumn="72"
+            endOffset="1501"/>
+    </incident>
+
+    <incident
+        id="IntentFilterUniqueDataAttributes"
+        severity="warning"
+        message="Consider splitting data tag into multiple tags with individual attributes to avoid confusion">
+        <fix-replace
+            description="Replace with &lt;data android:scheme=&quot;daysleft&quot; />..."
+            robot="true"
+            replacement="&lt;data android:scheme=&quot;daysleft&quot; />&#xA;                &lt;data android:host=&quot;paywall&quot; />"
+            priority="0"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="34"
+            column="17"
+            startOffset="1518"
+            endLine="34"
+            endColumn="74"
+            endOffset="1575"/>
+    </incident>
+
+    <incident
+        id="IntentFilterUniqueDataAttributes"
+        severity="warning"
+        message="Consider splitting data tag into multiple tags with individual attributes to avoid confusion">
+        <fix-replace
+            description="Replace with &lt;data android:scheme=&quot;daysleft&quot; />..."
+            robot="true"
+            replacement="&lt;data android:scheme=&quot;daysleft&quot; />&#xA;                &lt;data android:host=&quot;list&quot; />"
+            priority="0"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="35"
+            column="17"
+            startOffset="1592"
+            endLine="35"
+            endColumn="71"
+            endOffset="1646"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 8.13 is available: 8.14.8">
+        <fix-replace
+            description="Update to 8.14.8"
+            oldString="8.13"
+            replacement="8.14.8"
+            priority="0"/>
+        <location
+            file="../gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="79"
+            endOffset="143"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 8.13.2 is available: 9.5.3">
+        <fix-replace
+            description="Replace with 9.5.3"
+            family="Update versions"
+            oldString="8.13.2"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="15"
+            endOffset="25"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.5.3"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.devtools.ksp than 2.2.21-2.0.5 is available: 2.3.15">
+        <fix-replace
+            description="Change to 2.3.15"
+            family="Update versions"
+            oldString="2.2.21-2.0.5"
+            replacement="2.3.15"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="4"
+            column="7"
+            startOffset="50"
+            endLine="4"
+            endColumn="21"
+            endOffset="64"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2026.06.01 is available: 2026.12.00">
+        <fix-replace
+            description="Change to 2026.12.00"
+            family="Update versions"
+            oldString="2026.06.01"
+            replacement="2026.12.00"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="5"
+            column="14"
+            startOffset="78"
+            endLine="5"
+            endColumn="26"
+            endOffset="90"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.hilt:hilt-compiler than 1.2.0 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.2.0"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="7"
+            column="16"
+            startOffset="122"
+            endLine="7"
+            endColumn="23"
+            endOffset="129"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.hilt:hilt-navigation-compose than 1.2.0 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.2.0"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="7"
+            column="16"
+            startOffset="122"
+            endLine="7"
+            endColumn="23"
+            endOffset="129"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.hilt:hilt-work than 1.2.0 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.2.0"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="7"
+            column="16"
+            startOffset="122"
+            endLine="7"
+            endColumn="23"
+            endOffset="129"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.activity:activity-compose than 1.12.4 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.12.4"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="12"
+            column="12"
+            startOffset="211"
+            endLine="12"
+            endColumn="20"
+            endOffset="219"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="13"
+            column="13"
+            startOffset="232"
+            endLine="13"
+            endColumn="21"
+            endOffset="240"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="13"
+            column="13"
+            startOffset="232"
+            endLine="13"
+            endColumn="21"
+            endOffset="240"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-compose than 2.9.6 is available: 2.10.2">
+        <fix-replace
+            description="Change to 2.10.2"
+            family="Update versions"
+            oldString="2.9.6"
+            replacement="2.10.2"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="14"
+            column="14"
+            startOffset="254"
+            endLine="14"
+            endColumn="21"
+            endOffset="261"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.17.0 is available: 1.19.1">
+        <fix-replace
+            description="Change to 1.19.1"
+            family="Update versions"
+            oldString="1.17.0"
+            replacement="1.19.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="15"
+            column="8"
+            startOffset="269"
+            endLine="15"
+            endColumn="16"
+            endOffset="277"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.exifinterface:exifinterface than 1.4.1 is available: 1.4.2">
+        <fix-replace
+            description="Change to 1.4.2"
+            family="Update versions"
+            oldString="1.4.1"
+            replacement="1.4.2"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="17"
+            column="8"
+            startOffset="305"
+            endLine="17"
+            endColumn="15"
+            endOffset="312"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.android than 2.2.21 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.2.21"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="35"
+            endLine="3"
+            endColumn="18"
+            endOffset="43"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.2.21 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.2.21"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="35"
+            endLine="3"
+            endColumn="18"
+            endOffset="43"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.google.dagger.hilt.android than 2.56.2 is available: 2.61">
+        <fix-replace
+            description="Change to 2.61"
+            family="Update versions"
+            oldString="2.56.2"
+            replacement="2.61"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="6"
+            column="8"
+            startOffset="98"
+            endLine="6"
+            endColumn="16"
+            endOffset="106"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.google.dagger:hilt-android than 2.56.2 is available: 2.61">
+        <fix-replace
+            description="Change to 2.61"
+            family="Update versions"
+            oldString="2.56.2"
+            replacement="2.61"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="6"
+            column="8"
+            startOffset="98"
+            endLine="6"
+            endColumn="16"
+            endOffset="106"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.google.dagger:hilt-android-compiler than 2.56.2 is available: 2.61">
+        <fix-replace
+            description="Change to 2.61"
+            family="Update versions"
+            oldString="2.56.2"
+            replacement="2.61"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="6"
+            column="8"
+            startOffset="98"
+            endLine="6"
+            endColumn="16"
+            endOffset="106"/>
+    </incident>
+
+    <incident
+        id="UnsafeProtectedBroadcastReceiver"
+        severity="warning"
+        message="This broadcast receiver declares an intent-filter for a protected broadcast action string, which can only be sent by the system, not third-party applications. However, the receiver&apos;s `onReceive` method does not appear to call `getAction` to ensure that the received Intent&apos;s action string matches the expected value, potentially making it possible for another actor to send a spoofed intent with no action string or a different action string and cause undesired behavior.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/WidgetWorkers.kt"
+            line="48"
+            column="18"
+            startOffset="1425"
+            endLine="48"
+            endColumn="27"
+            endOffset="1434"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="Unnecessary; `SDK_INT` is never &lt; 26">
+        <fix-data conditional="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+            line="85"
+            column="13"
+            startOffset="3193"
+            endLine="85"
+            endColumn="39"
+            endOffset="3219"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="This folder configuration (`v26`) is unnecessary; `minSdkVersion` is 26. Merge all the resources in this folder into `mipmap-anydpi`.">
+        <fix-data file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26" folderName="mipmap-anydpi" requiresApi="26"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(uri)"
+            replacement="uri.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/EventGlanceWidget.kt"
+                startOffset="10526"
+                endOffset="10540"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/EventGlanceWidget.kt"
+            line="276"
+            column="16"
+            startOffset="10526"
+            endLine="276"
+            endColumn="30"
+            endOffset="10540"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(uri)"
+            replacement="uri.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/EventGlanceWidget.kt"
+                startOffset="10526"
+                endOffset="10540"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/EventGlanceWidget.kt"
+            line="276"
+            column="16"
+            startOffset="10526"
+            endLine="276"
+            endColumn="30"
+            endOffset="10540"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX function `createBitmap` instead?">
+        <fix-replace
+            description="Replace with the createBitmap function"
+            family="Replace with the createBitmap function"
+            robot="true"
+            independent="true"
+            oldString="Bitmap.createBitmap(8, 64, Bitmap.Config.ARGB_8888)"
+            replacement="createBitmap(8, 64)"
+            reformat="value"
+            imports="androidx.core.graphics.createBitmap"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/EventGlanceWidget.kt"
+                startOffset="11696"
+                endOffset="11747"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/EventGlanceWidget.kt"
+            line="307"
+            column="22"
+            startOffset="11696"
+            endLine="307"
+            endColumn="73"
+            endOffset="11747"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `Bitmap.scale` instead?">
+        <fix-replace
+            description="Replace with the scale extension function"
+            family="Replace with the scale extension function"
+            robot="true"
+            independent="true"
+            oldString="Bitmap.createScaledBitmap(bitmap, width, height, true)"
+            replacement="bitmap.scale(width, height)"
+            reformat="value"
+            imports="androidx.core.graphics.scale"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/data/ImageStore.kt"
+                startOffset="3531"
+                endOffset="3585"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/data/ImageStore.kt"
+            line="89"
+            column="16"
+            startOffset="3531"
+            endLine="89"
+            endColumn="70"
+            endOffset="3585"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="android.net.Uri.parse(&quot;daysleft://event/${plan.identifier.substringBefore(&apos;#&apos;)}&quot;)"
+            replacement="&quot;daysleft://event/${plan.identifier.substringBefore(&apos;#&apos;)}&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+                startOffset="4288"
+                endOffset="4369"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+            line="109"
+            column="20"
+            startOffset="4288"
+            endLine="109"
+            endColumn="101"
+            endOffset="4369"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="android.net.Uri.parse(&quot;daysleft://event/${plan.identifier.substringBefore(&apos;#&apos;)}&quot;)"
+            replacement="&quot;daysleft://event/${plan.identifier.substringBefore(&apos;#&apos;)}&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+                startOffset="4288"
+                endOffset="4369"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+            line="109"
+            column="20"
+            startOffset="4288"
+            endLine="109"
+            endColumn="101"
+            endOffset="4369"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?">
+        <fix-composite
+            description="Replace with the edit extension function"
+            family="Replace with the edit extension function"
+            robot="true"
+            independent="true">
+            <fix-replace
+                description="Replace with edit"
+                robot="true"
+                independent="true"
+                oldString="edit("
+                replacement="edit"
+                reformat="value"
+                imports="androidx.core.content.edit"
+                priority="0">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+                    startOffset="6679"
+                    endOffset="6684"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with  {"
+                robot="true"
+                independent="true"
+                oldString=")"
+                replacement=" {"
+                priority="0">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+                    startOffset="6684"
+                    endOffset="6685"/>
+            </fix-replace>
+            <fix-replace
+                description="Delete &quot;.&quot;"
+                robot="true"
+                independent="true"
+                oldString="."
+                replacement=""
+                priority="0">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+                    startOffset="6685"
+                    endOffset="6686"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with }"
+                robot="true"
+                independent="true"
+                oldString=".apply()"
+                replacement="}"
+                priority="0">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+                    startOffset="6712"
+                    endOffset="6720"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/notifications/ReminderWorker.kt"
+            line="161"
+            column="9"
+            startOffset="6673"
+            endLine="161"
+            endColumn="21"
+            endOffset="6685"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX function `createBitmap` instead?">
+        <fix-replace
+            description="Replace with the createBitmap function"
+            family="Replace with the createBitmap function"
+            robot="true"
+            independent="true"
+            oldString="Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)"
+            replacement="createBitmap(width, height)"
+            reformat="value"
+            imports="androidx.core.graphics.createBitmap"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/sharing/ShareRenderer.kt"
+                startOffset="886"
+                endOffset="945"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/sharing/ShareRenderer.kt"
+            line="25"
+            column="22"
+            startOffset="886"
+            endLine="25"
+            endColumn="81"
+            endOffset="945"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="android.net.Uri.parse(uri)"
+            replacement="uri.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/WidgetConfigActivity.kt"
+                startOffset="5070"
+                endOffset="5096"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/WidgetConfigActivity.kt"
+            line="132"
+            column="37"
+            startOffset="5070"
+            endLine="132"
+            endColumn="63"
+            endOffset="5096"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="android.net.Uri.parse(uri)"
+            replacement="uri.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/WidgetConfigActivity.kt"
+                startOffset="5070"
+                endOffset="5096"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/datnuclear/daysleft/widget/WidgetConfigActivity.kt"
+            line="132"
+            column="37"
+            startOffset="5070"
+            endLine="132"
+            endColumn="63"
+            endOffset="5096"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;See you again&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/widget_preview_large.xml"
+            line="12"
+            column="9"
+            startOffset="429"
+            endLine="12"
+            endColumn="37"
+            endOffset="457"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;24 days left&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/widget_preview_large.xml"
+            line="19"
+            column="9"
+            startOffset="654"
+            endLine="19"
+            endColumn="36"
+            endOffset="681"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Flight home&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/widget_preview_large.xml"
+            line="27"
+            column="9"
+            startOffset="905"
+            endLine="27"
+            endColumn="35"
+            endOffset="931"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;6 days left&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/widget_preview_large.xml"
+            line="34"
+            column="9"
+            startOffset="1128"
+            endLine="34"
+            endColumn="35"
+            endOffset="1154"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;See you again&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/widget_preview_medium.xml"
+            line="13"
+            column="9"
+            startOffset="467"
+            endLine="13"
+            endColumn="37"
+            endOffset="495"/>
+    </incident>
+
+</incidents>

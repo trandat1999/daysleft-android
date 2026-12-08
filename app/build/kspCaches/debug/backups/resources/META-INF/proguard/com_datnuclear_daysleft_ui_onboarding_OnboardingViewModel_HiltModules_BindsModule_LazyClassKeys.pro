@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.datnuclear.daysleft.ui.onboarding.OnboardingViewModel

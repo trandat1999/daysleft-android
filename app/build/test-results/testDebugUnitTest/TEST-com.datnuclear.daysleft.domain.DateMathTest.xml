@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.datnuclear.daysleft.domain.DateMathTest" tests="37" skipped="0" failures="0" errors="0" timestamp="2026-12-07T11:21:21.146Z" hostname="DATTH" time="0.042">
+  <properties/>
+  <testcase name="countUpFutureBehavesAsLeft" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.021"/>
+  <testcase name="yearlyAlreadyPassedMovesToNextYear" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.004"/>
+  <testcase name="monthlyAfterClampMovesToMarch31" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="leapDayNextYearClampsToFebruary28" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="springForwardDoesNotSkipACalendarDay" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="todayTimedStillUpcomingIsLeft" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="timedHoursStayConsistentAcrossSpringForward" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="leapDayReturnsFebruary29InTheNextLeapYear" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="todayTimedAlreadyPassedIsAgo" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="countdownFuture" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="includesTimeUnder24HoursRequestsATimer" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="fallBackDoesNotDoubleACalendarDay" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="monthlyPreservesClockTime" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="midnightBoundaryIsStillOneCalendarDay" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="countUpIgnoresRepeatForTheTotal" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="repeatNoneStaysOnTheOriginalDateWhenPast" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="dateOnlyTenDaysLeft" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="dateOnlyTenDaysAgo" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="justAfterMidnightOnTheEventDayIsToday" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="farFutureDoesNotCrash" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="leapDayReturnsItselfOnThatDay" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="futureOriginalYearlyDoesNotJumpBackward" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="includesTimeOver24HoursDoesNotRequestATimer" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="dateOnlySameDayIsToday" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="countdownPast" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="weeksComeFromTheTotalDayCount" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="autoPastCountsUpFromTheOriginalDate" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="autoRepeatingCountsDownToTheNextOccurrence" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="autoFutureCountsDown" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="yearlyLaterThisYear" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="leapDayKeepsTheClockTimeWhenClamped" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="farPastDoesNotCrash" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="breakdownYearsMonthsAndDays" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="monthlyClampsJanuary31ToFebruary28" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <testcase name="timeZoneChangesTheCalendarDay" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="countUpPast" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.0"/>
+  <testcase name="dateOnlyIgnoresClockTime" classname="com.datnuclear.daysleft.domain.DateMathTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

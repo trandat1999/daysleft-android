@@ -1,0 +1,1 @@
+{"className":"com.datnuclear.daysleft.widget.Hilt_TimeChangeReceiver","classAnnotations":["dagger.hilt.android.internal.OnReceiveBytecodeInjectionMarker"],"interfaces":[],"superClasses":["android.content.BroadcastReceiver","java.lang.Object"]}

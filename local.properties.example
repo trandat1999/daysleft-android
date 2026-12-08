@@ -1,0 +1,14 @@
+## Copy to local.properties. That file is gitignored.
+## sdk.dir is created by Android Studio, or point it at your Android SDK.
+# sdk.dir=C:\\Users\\you\\AppData\\Local\\Android\\Sdk
+
+## RevenueCat public SDK key (client key, not a secret). Leave the placeholder
+## until the Play Console products and RevenueCat project exist.
+revenuecat.public.sdk.key=goog_REPLACE_WITH_REVENUECAT_PUBLIC_SDK_KEY
+
+## Optional release signing. Omit these until you create an upload keystore.
+## Play App Signing holds the app signing key; this file is only the upload key.
+# release.store.file=C:\\path\\to\\upload.keystore
+# release.store.password=
+# release.key.alias=
+# release.key.password=

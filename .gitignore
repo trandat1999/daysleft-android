@@ -1,0 +1,25 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.hprof
+.cxx/
+
+# Signing material and Play credentials. Never commit these.
+*.jks
+*.keystore
+play-service-account.json
+google-services.json
+**/release/
+
+# Generated project files
+.kotlin/
+local.properties

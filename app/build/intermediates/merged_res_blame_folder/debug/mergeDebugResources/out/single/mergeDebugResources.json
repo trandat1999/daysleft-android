@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/layout_widget_preview_medium.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/layout/widget_preview_medium.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/xml_file_paths.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/layout_widget_preview_large.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/layout/widget_preview_large.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/xml_widget_small.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/xml/widget_small.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/xml_backup_rules.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/drawable_ic_stat_daysleft.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/drawable/ic_stat_daysleft.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/xml_widget_large.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/xml/widget_large.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/drawable_widget_preview_background.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/drawable/widget_preview_background.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/xml_widget_medium.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/xml/widget_medium.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/layout_widget_preview_small.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/layout/widget_preview_small.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.datnuclear.daysleft.app-debug-59:/xml_data_extraction_rules.xml.flat",
+        "source": "com.datnuclear.daysleft.app-main-61:/xml/data_extraction_rules.xml"
+    }
+]
